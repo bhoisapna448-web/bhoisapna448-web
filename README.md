@@ -24,7 +24,7 @@ Hello, I'm **Sapna Bhoi**. I'm currently focused on **[add your role, studies, o
 
 ## ⚙️ Technology & Tools
 
-Add your verified technologies below. The profile currently has no public repositories or technology details to confirm a stack, so these slots are intentionally left as placeholders rather than guessed skills.
+Only this profile repository is currently public, so it does not confirm a technology stack. Add your verified skills below; the placeholders avoid implying tools or experience that have not been shared.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Technology%201-Add%20skill-0B1426?style=for-the-badge&labelColor=142744&color=C9A227" alt="Technology placeholder 1" />
@@ -66,7 +66,7 @@ To add recognizable technology icons, replace the badges above with your chosen 
 
 ## 🐍 Contribution Trail
 
-The snake animation is generated daily by GitHub Actions. It will appear after the workflow completes successfully for the first time.
+GitHub Actions generates the snake daily and publishes it to the `output` branch. To refresh it immediately, open **Actions → Generate contribution snake → Run workflow**.
 
 <p align="center">
   <picture>
