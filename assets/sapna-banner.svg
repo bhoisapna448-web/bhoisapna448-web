@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img" aria-labelledby="title description">
+  <title id="title">Sapna Bhoi — Turning Ideas Into Digital Experiences</title>
+  <desc id="description">A futuristic navy and royal blue banner with electric blue and gold accents, a subtle code motif, and the name Sapna Bhoi.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111F"/>
+      <stop offset=".54" stop-color="#0B1F3A"/>
+      <stop offset="1" stop-color="#163B65"/>
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#38BDF8" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#D4AF37" stop-opacity=".85"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="35%" r="62%">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#07111F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#8CCEF0" stroke-opacity=".08" stroke-width="1"/>
+      <circle cx="1" cy="1" r="1.5" fill="#D4AF37" fill-opacity=".26"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="500" rx="28" fill="url(#background)"/>
+  <rect width="1600" height="500" rx="28" fill="url(#glow)"/>
+  <rect width="1600" height="500" rx="28" fill="url(#grid)"/>
+
+  <path d="M0 398C302 342 496 474 788 414s463-156 812-78" fill="none" stroke="#38BDF8" stroke-opacity=".1" stroke-width="2"/>
+  <path d="M0 426C310 370 482 498 788 441s470-148 812-70" fill="none" stroke="#D4AF37" stroke-opacity=".14" stroke-width="2"/>
+  <path d="M972 116h210l42 42h220" fill="none" stroke="#38BDF8" stroke-opacity=".3" stroke-width="2"/>
+  <path d="M1040 368h146l34-34h197" fill="none" stroke="#D4AF37" stroke-opacity=".4" stroke-width="2"/>
+  <circle cx="1224" cy="158" r="5" fill="#38BDF8"/>
+  <circle cx="1224" cy="158" r="13" fill="#38BDF8" fill-opacity=".24" filter="url(#softGlow)"/>
+  <circle cx="1220" cy="334" r="5" fill="#D4AF37"/>
+  <circle cx="1220" cy="334" r="13" fill="#D4AF37" fill-opacity=".25" filter="url(#softGlow)"/>
+
+  <g transform="translate(1260 206)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m-25-28-30 28 30 28M25-28 55 0 25 28M10-42-10 42" stroke="#38BDF8" stroke-opacity=".75" stroke-width="4"/>
+    <circle cx="0" cy="0" r="88" stroke="#D4AF37" stroke-opacity=".16"/>
+    <circle cx="0" cy="0" r="112" stroke="#38BDF8" stroke-opacity=".1"/>
+  </g>
+
+  <text x="112" y="215" fill="#FFFFFF" font-family="Montserrat, Inter, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="3">SAPNA BHOI</text>
+  <rect x="116" y="246" width="390" height="3" rx="1.5" fill="url(#light)">
+    <animate attributeName="opacity" values=".65;1;.65" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="116" y="300" fill="#D4AF37" font-family="Montserrat, Inter, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="1.4">TURNING IDEAS INTO DIGITAL EXPERIENCES</text>
+  <text x="116" y="356" fill="#C5D2E3" font-family="Inter, Arial, sans-serif" font-size="20" letter-spacing=".7">MULTIDISCIPLINARY DEVELOPER  ·  DATA ANALYST  ·  CREATIVE DESIGNER  ·  VIDEO EDITOR</text>
+  <text x="116" y="405" fill="#8FA7C2" font-family="Inter, Arial, sans-serif" font-size="17" letter-spacing="1.2">B.SC. INFORMATION TECHNOLOGY  /  GUJARAT, INDIA</text>
+
+  <g fill="#D4AF37">
+    <circle cx="112" cy="130" r="3"/>
+    <circle cx="154" cy="130" r="3" fill-opacity=".55"/>
+    <circle cx="196" cy="130" r="3" fill-opacity=".3"/>
+  </g>
+</svg>

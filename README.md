@@ -1,95 +1,190 @@
 <div align="center">
 
-<a href="https://github.com/bhoisapna448-web">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1426,55:142744,100:C9A227&text=SAPNA%20BHOI&fontColor=F7F1DE&fontSize=54&fontAlignY=38&desc=Developer%20%7C%20Creator%20%7C%20Lifelong%20Learner&descAlignY=59&descSize=17&animation=fadeIn" alt="Navy and gold animated banner for Sapna Bhoi" width="100%" />
-</a>
+<img src="./assets/sapna-banner.svg" alt="Sapna Bhoi — Turning Ideas Into Digital Experiences" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=20&duration=3200&pause=900&color=C9A227&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Sapna+Bhoi;Welcome+to+my+GitHub+profile;Projects%2C+ideas%2C+and+learning+in+progress" alt="Animated introduction: Hello, I'm Sapna Bhoi" />
-</a>
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=21&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=720&height=45&lines=Software+Developer;Web+Development+Enthusiast;Data+Analytics+Learner;Graphic+Designer;Video+Editor" alt="Software Developer, Web Development Enthusiast, Data Analytics Learner, Graphic Designer, Video Editor" />
+
+<br />
+
+<strong>Turning Ideas Into Digital Experiences.</strong>
+
+<br /><br />
+
+<a href="https://www.linkedin.com/in/sapna-bhoi-7301a8395/"><img src="https://img.shields.io/badge/LinkedIn-Connect-163B65?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="Connect with Sapna on LinkedIn" /></a>
+<a href="https://github.com/bhoisapna448-web"><img src="https://img.shields.io/badge/GitHub-bhoisapna448--web-0B1F3A?style=for-the-badge&logo=github&logoColor=D4AF37" alt="Sapna's GitHub profile" /></a>
+
+<br />
+
+🎓 B.Sc. Information Technology Student &nbsp;·&nbsp; 📍 Gujarat, India
 
 </div>
 
 ---
 
-## ✦ About Me
+## About Me
 
-Hello, I'm **Sapna Bhoi**. I'm currently focused on **[add your role, studies, or area of focus]**. I use this space to share projects, document what I'm learning, and connect with the developer community.
+I’m **Sapna Bhoi**, a B.Sc. Information Technology student with a multidisciplinary interest in **software development, data analytics, graphic design, and video editing**. I enjoy exploring how technology and visual creativity can work together to make useful, engaging digital experiences.
 
-- **Currently exploring:** [Add a topic or technology]
-- **Working on:** [Add a current project or goal]
-- **Open to:** [Add collaboration interests, or remove this line]
+- Interested in building modern web applications and practical software solutions.
+- Enjoy working with data and turning it into clear, meaningful insights.
+- Explore graphic design and video editing as ways to communicate ideas visually.
+- Continuously learning new technologies and creative tools.
+- Aim to create digital solutions that are useful, thoughtful, and innovative.
 
-> Replace the bracketed prompts with details you can verify and are comfortable sharing.
+## Skills & Tools
 
-## ⚙️ Technology & Tools
+The tools and areas below reflect the interests and experience you shared. Proficiency levels weren’t provided, so this profile doesn’t label them as beginner, proficient, or expert.
 
-Only this profile repository is currently public, so it does not confirm a technology stack. Add your verified skills below; the placeholders avoid implying tools or experience that have not been shared.
+### Web Development
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Technology%201-Add%20skill-0B1426?style=for-the-badge&labelColor=142744&color=C9A227" alt="Technology placeholder 1" />
-  <img src="https://img.shields.io/badge/Technology%202-Add%20skill-0B1426?style=for-the-badge&labelColor=142744&color=C9A227" alt="Technology placeholder 2" />
-  <img src="https://img.shields.io/badge/Technology%203-Add%20skill-0B1426?style=for-the-badge&labelColor=142744&color=C9A227" alt="Technology placeholder 3" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,python,flask,mysql&theme=dark" alt="HTML, CSS, JavaScript, Bootstrap, Python, Flask, and MySQL" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bootstrap%205-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-163B65?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-To add recognizable technology icons, replace the badges above with your chosen tools using [Skill Icons](https://skillicons.dev/) (for example, `https://skillicons.dev/icons?i=python,git`).
+### Data Analytics
 
-## ✨ Featured Projects
+<p>
+  <img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/SQL-163B65?style=flat-square&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Data%20Visualization-38BDF8?style=flat-square&logoColor=07111F" alt="Data visualization" />
+</p>
+
+### Graphic Design
+
+<p>
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop" />
+  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white" alt="Adobe Illustrator" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/Social%20Media%20Design-163B65?style=flat-square&logoColor=white" alt="Social media design" />
+  <img src="https://img.shields.io/badge/Branding-D4AF37?style=flat-square&logoColor=07111F" alt="Branding" />
+</p>
+
+### Video Editing
+
+<p>
+  <img src="https://img.shields.io/badge/Video%20Editing-163B65?style=flat-square&logoColor=white" alt="Video editing" />
+  <img src="https://img.shields.io/badge/CapCut-111827?style=flat-square&logo=capcut&logoColor=white" alt="CapCut" />
+  <img src="https://img.shields.io/badge/Premiere%20Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white" alt="Adobe Premiere Pro" />
+  <img src="https://img.shields.io/badge/After%20Effects-9999FF?style=flat-square&logo=adobeaftereffects&logoColor=white" alt="Adobe After Effects" />
+  <img src="https://img.shields.io/badge/Motion%20Graphics-D4AF37?style=flat-square&logoColor=07111F" alt="Motion graphics" />
+</p>
+
+## Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏦 Gujarat Bank Management System</h3>
-      <p><strong>Project focus:</strong> [Add a concise, accurate summary of the problem solved and your contribution.]</p>
-      <p><strong>Built with:</strong> [Add verified technologies]</p>
-      <p><strong>Repository:</strong> [Add the project URL]</p>
+      <h3>01 · Gujarat Bank Management System</h3>
+      <p>A banking management web application designed to manage customers, accounts, deposits, withdrawals, and transaction records.</p>
+      <p><strong>Technologies</strong><br />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Flask-163B65?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/HTML%20%2F%20CSS%20%2F%20JavaScript-E8EEF5?style=flat-square&logoColor=07111F" alt="HTML, CSS, and JavaScript" />
+        <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+      </p>
+      <p><strong>Repository:</strong> <em>[Add the repository URL when available]</em></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 Student Performance Analysis</h3>
-      <p><strong>Project focus:</strong> [Add a concise, accurate summary of the analysis and its outcome.]</p>
-      <p><strong>Built with:</strong> [Add verified technologies]</p>
-      <p><strong>Repository:</strong> [Add the project URL]</p>
+      <h3>02 · Student Performance Analysis</h3>
+      <p>A data analytics project focused on student attendance, academic performance, and data visualization.</p>
+      <p><strong>Technologies</strong><br />
+        <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+        <img src="https://img.shields.io/badge/SQL-163B65?style=flat-square&logoColor=white" alt="SQL" />
+        <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      </p>
+      <p><strong>Repository:</strong> <em>[Add the repository URL when available]</em></p>
     </td>
   </tr>
 </table>
 
-## 📈 GitHub at a Glance
+*Project screenshots can be added here when you have images ready to share.*
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhoisapna448-web&show_icons=true&hide_border=true&bg_color=0B1426&title_color=C9A227&text_color=E8E3D5&icon_color=C9A227&rank_icon=github" alt="Sapna Bhoi's live GitHub statistics" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhoisapna448-web&layout=compact&hide_border=true&bg_color=0B1426&title_color=C9A227&text_color=E8E3D5" alt="Most-used languages from public GitHub repositories" height="170" />
-</p>
+## GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhoisapna448-web&bg_color=0B1426&color=E8E3D5&line=C9A227&point=F7F1DE&area=true&hide_border=true" alt="Live GitHub contribution activity graph" width="100%" />
-</p>
+<div align="center">
 
-## 🐍 Contribution Trail
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=bhoisapna448-web&show_icons=true&hide_border=true&bg_color=07111F&title_color=D4AF37&text_color=FFFFFF&icon_color=38BDF8&rank_icon=github" alt="GitHub profile statistics for Sapna Bhoi" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhoisapna448-web&layout=compact&hide_border=true&bg_color=07111F&title_color=D4AF37&text_color=FFFFFF" alt="Most-used languages from Sapna's public GitHub repositories" />
 
-GitHub Actions generates the snake daily and publishes it to the `output` branch. To refresh it immediately, open **Actions → Generate contribution snake → Run workflow**.
+<br />
+
+<img height="170" src="https://streak-stats.demolab.com?user=bhoisapna448-web&theme=dark&background=07111F&ring=D4AF37&fire=38BDF8&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=94A3B8&hide_border=true" alt="GitHub contribution streak statistics" />
+
+<br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhoisapna448-web&bg_color=07111F&color=FFFFFF&line=38BDF8&point=D4AF37&area=true&hide_border=true" alt="GitHub contribution activity graph" width="100%" />
+
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=bhoisapna448-web&style=for-the-badge&color=163B65&label=PROFILE+VISITS" alt="Profile visit counter" />
+
+</div>
+
+## Contribution Trail
+
+The GitHub Actions workflow generates the contribution snake daily and publishes its SVGs to the `output` branch.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhoisapna448-web/bhoisapna448-web/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhoisapna448-web/bhoisapna448-web/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake following the GitHub contribution graph" src="https://raw.githubusercontent.com/bhoisapna448-web/bhoisapna448-web/output/github-contribution-grid-snake.svg" width="100%" />
+    <img src="https://raw.githubusercontent.com/bhoisapna448-web/bhoisapna448-web/output/github-contribution-grid-snake.svg" alt="Animated snake following the GitHub contribution graph" width="100%" />
   </picture>
 </p>
 
-## 🤝 Connect
+## Beyond Coding
 
-<p align="center">
-  <a href="https://github.com/bhoisapna448-web"><img src="https://img.shields.io/badge/GitHub-bhoisapna448--web-0B1426?style=for-the-badge&logo=github&logoColor=C9A227" alt="GitHub profile" /></a>
-  <img src="https://img.shields.io/badge/LinkedIn-Add%20profile%20URL-142744?style=for-the-badge&logo=linkedin&logoColor=C9A227" alt="LinkedIn placeholder" />
-  <img src="https://img.shields.io/badge/Email-Add%20contact%20address-142744?style=for-the-badge&logo=gmail&logoColor=C9A227" alt="Email placeholder" />
-</p>
+Creativity is another way I explore ideas and solve problems. Beyond development and analytics, I’m interested in:
 
-<p align="center"><sub>Replace the LinkedIn and email placeholders with contact details you want to make public.</sub></p>
+| Visual creativity | Design & experience | Storytelling |
+| --- | --- | --- |
+| Graphic design | UI/UX design | Video editing |
+| Digital creativity | Visual systems | Motion & narrative |
+
+## Let’s Connect
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=16&duration=3000&pause=1200&color=C9A227&center=true&vCenter=true&width=600&lines=Thank+you+for+stopping+by;Let's+build+something+meaningful" alt="Animated thank-you footer" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:142744,100:0B1426&height=110&section=footer" alt="Decorative navy and gold footer" width="100%" />
+<a href="https://www.linkedin.com/in/sapna-bhoi-7301a8395/"><img src="https://img.shields.io/badge/LinkedIn-Sapna%20Bhoi-163B65?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn: Sapna Bhoi" /></a>
+<a href="https://github.com/bhoisapna448-web"><img src="https://img.shields.io/badge/GitHub-bhoisapna448--web-0B1F3A?style=for-the-badge&logo=github&logoColor=D4AF37" alt="GitHub: bhoisapna448-web" /></a>
+<img src="https://img.shields.io/badge/Email-Add%20address%20to%20connect-163B65?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email address not provided" />
 
 </div>
+
+<div align="center">
+
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=17&duration=3000&pause=1200&color=D4AF37&center=true&vCenter=true&width=620&height=35&lines=Thanks+for+visiting;Keep+building.+Keep+creating.;Turning+ideas+into+experiences." alt="Thanks for visiting — keep building and creating" />
+
+<br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,35:163B65,100:07111F&height=110&section=footer" alt="Gold, navy, and blue animated wave footer" width="100%" />
+
+</div>
+
+---
+
+### Setup & Customization
+
+- **Animations:** The typing text and footer are hosted SVGs. The contribution snake is produced by `.github/workflows/snake.yml`; to regenerate it now, open **Actions → Generate contribution snake → Run workflow**. The workflow also runs daily.
+- **Projects:** Replace each repository prompt with its actual URL and add screenshots only when you have them.
+- **Skills:** Adjust the tool lists and add proficiency labels only where you can accurately support them.
+- **Contact:** Replace the email badge with a public address if you want to share one.
+- **Publishing:** This is the profile repository (`bhoisapna448-web/bhoisapna448-web`); changes to its `main` branch appear on your GitHub profile.
